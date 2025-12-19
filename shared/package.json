@@ -1,0 +1,17 @@
+{
+  "name": "@techpulse/shared",
+  "version": "1.0.0",
+  "description": "Shared types and utilities for TechPulse",
+  "main": "types/index.ts",
+  "types": "types/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

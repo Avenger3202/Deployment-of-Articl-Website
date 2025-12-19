@@ -1,0 +1,35 @@
+# AWS Elastic Beanstalk Configuration
+# Deploy with: eb init && eb create && eb deploy
+
+option_settings:
+  aws:elasticbeanstalk:container:nodejs:
+    NodeCommand: "npm start"
+    NodeVersion: 18.x
+  
+  aws:elasticbeanstalk:application:environment:
+    NODE_ENV: production
+    PORT: 8080
+  
+  aws:autoscaling:launchconfiguration:
+    InstanceType: t3.micro
+    IamInstanceProfile: aws-elasticbeanstalk-ec2-role
+  
+  aws:autoscaling:asg:
+    MinSize: 1
+    MaxSize: 4
+  
+  aws:elasticbeanstalk:environment:
+    LoadBalancerType: application
+    ServiceRole: aws-elasticbeanstalk-service-role
+  
+  aws:elbv2:listener:default:
+    ListenerEnabled: true
+    Protocol: HTTP
+  
+  aws:elasticbeanstalk:healthreporting:system:
+    SystemType: enhanced
+  
+  aws:elasticbeanstalk:cloudwatch:logs:
+    StreamLogs: true
+    DeleteOnTerminate: false
+    RetentionInDays: 7

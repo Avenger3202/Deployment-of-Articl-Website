@@ -1,0 +1,4 @@
+id,slug,title,description,skillLevel,icon,color,totalLessons,estimatedHours,published,order,createdAt,updatedAt
+1,intro-to-react,Introduction to React,Master the fundamentals of React and build modern web applications with confidence.,beginner,Code,blue,5,10,TRUE,1,2024-01-15T10:00:00Z,2024-01-15T10:00:00Z
+2,python-basics,Python Programming Basics,Learn Python from scratch and start your programming journey with one of the most popular languages.,beginner,Terminal,green,8,15,TRUE,2,2024-01-15T10:00:00Z,2024-01-15T10:00:00Z
+3,advanced-javascript,Advanced JavaScript,Deep dive into advanced JavaScript concepts including closures promises and async programming.,advanced,Zap,purple,10,20,TRUE,3,2024-01-15T10:00:00Z,2024-01-15T10:00:00Z

@@ -1,0 +1,251 @@
+id,slug,title,description,skillLevel,estimatedTime,pathId,order,content,objectives,prerequisites,nextLessonId,published,publishedAt,imageUrl,createdAt,updatedAt
+1,react-intro,What is React?,Learn what React is and why it's one of the most popular JavaScript libraries for building user interfaces.,beginner,30,1,1,"# What is React?
+
+React is a JavaScript library for building user interfaces particularly single-page applications. It was developed by Facebook and is now maintained by Facebook and a community of developers.
+
+## Key Concepts
+
+### Components
+React applications are built using components - reusable pieces of UI that can be composed together.
+
+### Virtual DOM
+React uses a virtual DOM to efficiently update the actual DOM making applications fast and responsive.
+
+### JSX
+JSX is a syntax extension that allows you to write HTML-like code in JavaScript.
+
+## Why React?
+
+1. **Component-Based**: Build encapsulated components that manage their own state
+2. **Declarative**: Design simple views for each state in your application
+3. **Learn Once Write Anywhere**: Use React for web mobile (React Native) and more
+
+## Getting Started
+
+In the next lesson we'll set up your development environment and create your first React component!","[""Understand what React is"",""Learn about components"",""Understand the Virtual DOM"",""Know why React is popular""]",[],2,TRUE,2024-01-15T10:00:00Z,https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800,2024-01-15T10:00:00Z,2024-01-15T10:00:00Z
+2,react-setup,Setting Up React,Set up your development environment and create your first React application using Create React App.,beginner,45,1,2,"# Setting Up React
+
+Let's get your development environment ready for React development.
+
+## Prerequisites
+
+You'll need:
+- Node.js (version 14 or higher)
+- npm or yarn package manager
+- A code editor (VS Code recommended)
+
+## Installation Steps
+
+### 1. Install Node.js
+Download and install Node.js from nodejs.org
+
+### 2. Create React App
+Run this command in your terminal:
+```bash
+npx create-react-app my-first-app
+cd my-first-app
+npm start
+```
+
+### 3. Project Structure
+Your new React app will have this structure:
+```
+my-first-app/
+├── node_modules/
+├── public/
+├── src/
+│   ├── App.js
+│   ├── index.js
+│   └── ...
+├── package.json
+└── README.md
+```
+
+## Understanding the Files
+
+- **src/index.js**: Entry point of your application
+- **src/App.js**: Main component
+- **public/index.html**: HTML template
+
+## Next Steps
+
+Now that your environment is set up we'll create your first component in the next lesson!","[""Install Node.js and npm"",""Create a React application"",""Understand project structure"",""Run the development server""]","[""1""]",3,TRUE,2024-01-15T10:00:00Z,https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800,2024-01-15T10:00:00Z,2024-01-15T10:00:00Z
+3,python-intro,Introduction to Python,Discover Python one of the most versatile and beginner-friendly programming languages in the world.,beginner,30,2,1,"# Introduction to Python
+
+Python is a high-level interpreted programming language known for its simplicity and readability.
+
+## Why Python?
+
+### Easy to Learn
+Python's syntax is clear and intuitive making it perfect for beginners.
+
+### Versatile
+Use Python for:
+- Web development
+- Data science
+- Machine learning
+- Automation
+- Game development
+
+### Powerful Libraries
+Python has extensive libraries for almost any task you can imagine.
+
+## Your First Python Program
+
+```python
+print(""Hello World!"")
+```
+
+That's it! This simple line prints text to the screen.
+
+## Python Basics
+
+### Variables
+```python
+name = ""Alice""
+age = 25
+height = 5.6
+```
+
+### Data Types
+- Strings: ""Hello""
+- Integers: 42
+- Floats: 3.14
+- Booleans: True False
+
+## What's Next?
+
+In the following lessons we'll dive deeper into Python's features and build real projects!","[""Understand what Python is"",""Learn basic syntax"",""Write your first program"",""Understand data types""]",[],4,TRUE,2024-01-15T10:00:00Z,https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=800,2024-01-15T10:00:00Z,2024-01-15T10:00:00Z
+4,javascript-closures,Understanding Closures,Master one of JavaScript's most powerful features - closures and lexical scope.,advanced,60,3,1,"# Understanding Closures
+
+Closures are one of the most powerful and often misunderstood features in JavaScript.
+
+## What is a Closure?
+
+A closure is a function that has access to variables in its outer (enclosing) lexical scope even after the outer function has returned.
+
+## Example
+
+```javascript
+function outer() {
+  const message = ""Hello"";
+  
+  function inner() {
+    console.log(message);
+  }
+  
+  return inner;
+}
+
+const myFunction = outer();
+myFunction(); // Prints: ""Hello""
+```
+
+## Why Closures Matter
+
+### 1. Data Privacy
+```javascript
+function createCounter() {
+  let count = 0;
+  
+  return {
+    increment: () => ++count,
+    decrement: () => --count,
+    getCount: () => count
+  };
+}
+
+const counter = createCounter();
+counter.increment(); // 1
+counter.increment(); // 2
+```
+
+### 2. Function Factories
+```javascript
+function multiplier(factor) {
+  return (number) => number * factor;
+}
+
+const double = multiplier(2);
+const triple = multiplier(3);
+
+double(5); // 10
+triple(5); // 15
+```
+
+## Common Pitfalls
+
+Be careful with closures in loops - they can capture variables in unexpected ways!
+
+## Practice
+
+Try creating your own closures to solidify your understanding!","[""Understand what closures are"",""Learn lexical scope"",""Create private variables"",""Build function factories""]",[],5,TRUE,2024-01-15T10:00:00Z,https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=800,2024-01-15T10:00:00Z,2024-01-15T10:00:00Z
+5,react-components,Creating Components,Learn how to create and use React components to build reusable UI elements.,beginner,40,1,3,"# Creating Components
+
+Components are the building blocks of React applications.
+
+## Function Components
+
+The modern way to create components:
+
+```javascript
+function Welcome(props) {
+  return <h1>Hello {props.name}!</h1>;
+}
+```
+
+## Using Components
+
+```javascript
+function App() {
+  return (
+    <div>
+      <Welcome name=""Alice"" />
+      <Welcome name=""Bob"" />
+    </div>
+  );
+}
+```
+
+## Props
+
+Props (properties) are how you pass data to components:
+
+```javascript
+function UserCard({ name email avatar }) {
+  return (
+    <div className=""card"">
+      <img src={avatar} alt={name} />
+      <h2>{name}</h2>
+      <p>{email}</p>
+    </div>
+  );
+}
+```
+
+## Component Composition
+
+Build complex UIs by composing simple components:
+
+```javascript
+function UserList({ users }) {
+  return (
+    <div>
+      {users.map(user => (
+        <UserCard key={user.id} {...user} />
+      ))}
+    </div>
+  );
+}
+```
+
+## Best Practices
+
+1. Keep components small and focused
+2. Use descriptive names
+3. Extract reusable logic
+4. Follow the single responsibility principle
+
+## Next Up
+
+In the next lesson we'll learn about state and how to make components interactive!","[""Create function components"",""Use props effectively"",""Compose components"",""Follow best practices""]","[""1"",""2""]",,TRUE,2024-01-15T10:00:00Z,https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800,2024-01-15T10:00:00Z,2024-01-15T10:00:00Z
